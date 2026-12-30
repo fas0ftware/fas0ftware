@@ -18,7 +18,7 @@ I build practical software: automation, data tools, bots, network and security u
 
 ## Projects
 
-30 open-source projects, grouped by what they are for. Details and pictures are in each repository.
+31 open-source projects, grouped by what they are for. Details and pictures are in each repository.
 
 ### Security and network
 
@@ -44,6 +44,7 @@ I build practical software: automation, data tools, bots, network and security u
 | Project | What it does | Stack | Version |
 |---|---|---|---|
 | [**Demeter**](https://github.com/fas0ftware/demeter) | Rows of a website or a JSON API into Excel, from a short recipe, and what changed since | Python (stdlib only) | 0.3 |
+| [**Harmonia**](https://github.com/fas0ftware/harmonia) | Many Excel and CSV files into one clean table, with conflicts written down | Python (stdlib only) | 0.2 |
 | [**Clio**](https://github.com/fas0ftware/clio) | One CSV or Excel file in, one readable report with charts out | Python (stdlib only) | 0.3 |
 | [**Orion**](https://github.com/fas0ftware/Project_Orion) | Price-drop alerts on Telegram for any shop page | Python, BeautifulSoup | 2.1 |
 | [**Heimdall**](https://github.com/fas0ftware/Project_Heimdall) | Stock dashboard: RSI, MACD, risk, lump sum against monthly investing | Python, Streamlit, Plotly | 2.0 |
